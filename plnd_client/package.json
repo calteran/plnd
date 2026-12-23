@@ -74,7 +74,7 @@
     "istanbul-lib-instrument": "^6.0.3",
     "jsdom": "^29.1.1",
     "license-checker-rseidelsohn": "^5.0.1",
-    "npm-check-updates": "^22.2.9",
+    "npm-check-updates": "^23.1.0",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.62.1",
     "vitest": "^4.0.8"
